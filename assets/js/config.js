@@ -35,37 +35,37 @@ window.SITE = {
 
   /* Header "Services" dropdown (7 core services). Footer labels still come from serviceGroups below. */
   menuServices: [
-    { slug: "piles-haemorrhoid-surgery", label: "Piles (Haemorrhoids)" },
-    { slug: "fissure-treatment", label: "Fissure in Ano" },
-    { slug: "fistula-treatment", label: "Fistula in Ano" },
-    { slug: "pilonidal-sinus-surgery", label: "Pilonidal Sinus" },
-    { slug: "hernia-repair-surgery", label: "Hernia" },
-    { slug: "appendix-surgery", label: "Appendix" },
-    { slug: "gallbladder-stone-surgery", label: "Gallbladder" },
+    { slug: "piles-treatment-specialist-kharadi-pune", label: "Piles (Haemorrhoids)" },
+    { slug: "fissure-treatment-specialist-kharadi-pune", label: "Fissure in Ano" },
+    { slug: "fistula-treatment-specialist-kharadi-pune", label: "Fistula in Ano" },
+    { slug: "pilonidal-sinus-treatment-specialist-kharadi-pune", label: "Pilonidal Sinus" },
+    { slug: "hernia-surgery-specialist-kharadi-pune", label: "Hernia" },
+    { slug: "appendix-surgery-specialist-kharadi-pune", label: "Appendix" },
+    { slug: "gallbladder-stone-surgery-specialist-kharadi-pune", label: "Gallbladder" },
   ],
 
   /* Services menu (header dropdown). To add a service: copy a services/<folder>/, then add one line here. */
   serviceGroups: [
     { title: "Anorectal Surgeries", items: [
-      { slug: "piles-haemorrhoid-surgery", label: "Piles (Haemorrhoid) Treatment" },
-      { slug: "fissure-treatment", label: "Anal Fissure Treatment" },
-      { slug: "fistula-treatment", label: "Anal Fistula Treatment" },
-      { slug: "pilonidal-sinus-surgery", label: "Pilonidal Sinus Treatment" },
+      { slug: "piles-treatment-specialist-kharadi-pune", label: "Piles (Haemorrhoid) Treatment" },
+      { slug: "fissure-treatment-specialist-kharadi-pune", label: "Anal Fissure Treatment" },
+      { slug: "fistula-treatment-specialist-kharadi-pune", label: "Anal Fistula Treatment" },
+      { slug: "pilonidal-sinus-treatment-specialist-kharadi-pune", label: "Pilonidal Sinus Treatment" },
     ] },
     { title: "Laparoscopic & Abdominal Surgeries", items: [
-      { slug: "gallbladder-stone-surgery", label: "Gallbladder Stone Surgery" },
-      { slug: "hernia-repair-surgery", label: "Hernia Repair Surgery" },
-      { slug: "appendix-surgery", label: "Appendix Surgery" },
+      { slug: "gallbladder-stone-surgery-specialist-kharadi-pune", label: "Gallbladder Stone Surgery" },
+      { slug: "hernia-surgery-specialist-kharadi-pune", label: "Hernia Repair Surgery" },
+      { slug: "appendix-surgery-specialist-kharadi-pune", label: "Appendix Surgery" },
     ] },
   ],
 
   /* Services shown in the footer (slugs from the list above) */
   footerServices: [
-    "piles-haemorrhoid-surgery",
-    "fissure-treatment",
-    "fistula-treatment",
-    "gallbladder-stone-surgery",
-    "hernia-repair-surgery",
-    "appendix-surgery",
+    "piles-treatment-specialist-kharadi-pune",
+    "fissure-treatment-specialist-kharadi-pune",
+    "fistula-treatment-specialist-kharadi-pune",
+    "gallbladder-stone-surgery-specialist-kharadi-pune",
+    "hernia-surgery-specialist-kharadi-pune",
+    "appendix-surgery-specialist-kharadi-pune",
   ]
 };

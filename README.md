@@ -14,7 +14,7 @@ Open `index.html` in a browser (or upload the folder to any hosting) - that's al
 | Page text, headings, FAQs, images | that page's own `index.html` |
 
 ## Add a new service
-1. Copy an existing folder, e.g. `services/fistula-treatment/` -> `services/my-new-service/`, edit its `index.html` (title, description, canonical URL, text, image `assets/img/service-my-new-service.jpg`).
+1. Copy an existing folder, e.g. `services/fistula-treatment-specialist-kharadi-pune/` -> `services/my-new-service/`, edit its `index.html` (title, description, canonical URL, text, image `assets/img/service-my-new-service.jpg`).
 2. Add one line in `assets/js/config.js` -> `serviceGroups` (slug = folder name). The header menu updates on every page. Optionally add the slug to `footerServices`.
 3. Add its card in `services/index.html` (copy a neighbouring card) and a `<url>` entry in `sitemap.xml`.
 
@@ -42,7 +42,7 @@ Replace files in `assets/img/` using the same file names (`hero-1`, `service-<na
 
 ## Service internal pages (static HTML)
 
-All service pages use the same layout as `services/piles-haemorrhoid-surgery/index.html`
+All service pages use the same layout as `services/piles-treatment-specialist-kharadi-pune/index.html`
 (hero, stats, on-page nav, then the same sections in the same order). The design lives in
 `assets/css/service-detail.css`, the behaviour in `assets/js/service-detail.js`.
 To edit a service, open its `services/<slug>/index.html` and change only the text.
